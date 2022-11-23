@@ -1,5 +1,5 @@
-**Welcome to the package-tracking-frontend wiki!**
+**¡Bienvenido a la documentacion de seguimiento de paquetes!**
 
-_Here you can find the [documentation for users]() and the [documentation for developers]()._
+_Aquí puedes encontrar la [documentación para usuarios]() y la [documentación para desarrolladores]()._
 
-_For more info, you can see the [README](https://github.com/Edwardb11/package-tracking-frontend/blob/main/README.MD)._
+_Para obtener más información, puede consultar el [LÉAME](https://github.com/Edwardb11/package-tracking-frontend/blob/main/README.MD)._
